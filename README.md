@@ -1,0 +1,2 @@
+# STARKER GAMES — Jogo da Velha
+Node.js + Socket.IO, partidas em memória. No Render crie Web Service, branch main, build `npm install`, start `npm start`. Envie os arquivos extraídos na raiz do repositório. Para testar localmente, npm install e npm start, abra http://localhost:3000. npm test valida regras. Salas são perdidas se o servidor reiniciar. A central STARKER GAMES permanece separada; adicione o endereço do novo serviço após publicação.
